@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scroll Animation CSS Only</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 2rem;
+      color: white;
+    }
+
+    .section1 { background: #1abc9c; }
+    .section2 { background: #3498db; }
+    .section3 { background: #9b59b6; }
+
+    .box {
+      opacity: 0;
+      transform: translateY(50px);
+      animation: fadeInUp 1s ease-out forwards;
+      animation-delay: 0.3s;
+    }
+
+    .section2 .box {
+      position: sticky;
+      top: 30%;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="section1">
+    <div class="box">Scroll Down</div>
+  </section>
+
+  <section class="section2">
+    <div class="box">Hello from Section 2!</div>
+  </section>
+
+  <section class="section3">
+    <div class="box">Section 3 is here!</div>
+  </section>
+</body>
+</html>
